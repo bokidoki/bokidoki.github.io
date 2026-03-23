@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+  <!-- Minima -->
+  <!-- Hexo theme created by @adisaktijrs -->
+
+  <!-- Basic Page Needs
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <meta charset="utf-8">
+
+  
+  <title>EN 40000-1-4 通用安全要求标准详解</title>
+  
+  <link rel="sitemap" href="https://bokidoki.github.iositemap.xml,sitemap.txt" />
+  
+  <link rel="canonical" href="https://bokidoki.github.io/standards/EN-pr40000/EN-40000-1-4-generic-security-requirements/">
+  
+  <meta name="description" content="概述prEN 40000-1-4 全称 “Cybersecurity requirements for products with digital elements - Part 1-4: Generic Security Requirements”，是 EN 40000 系列中最重要的产品导向标准">
+  
+  
+  <meta name="keywords" content="认证,标准,PCI,EN,网络安全,MPoC,PSTI,物联网安全,英国法规,ETSI,产品安全,合规声明,PSTI,物联网安全,英国法规,ETSI,产品安全,合规声明">
+  
+  <meta name="author" content="标准研究组">
+  
+  
+  
+  <meta property="og:site_name" content="认证标准解读" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="EN 40000-1-4 通用安全要求标准详解" />
+  
+  <meta property="og:description" content="概述prEN 40000-1-4 全称 “Cybersecurity requirements for products with digital elements - Part 1-4: Generic Security Requirements”，是 EN 40000 系列中最重要的产品导向标准">
+  
+  <meta property="og:url" content="https://bokidoki.github.io/standards/EN-pr40000/EN-40000-1-4-generic-security-requirements/" />
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EN 40000-1-4 通用安全要求标准详解">
+  
+  <meta name="twitter:description" content="概述prEN 40000-1-4 全称 “Cybersecurity requirements for products with digital elements - Part 1-4: Generic Security Requirements”，是 EN 40000 系列中最重要的产品导向标准">
+  
+  
+  
+  
+  <meta name="twitter:url" content="https://bokidoki.github.io/standards/EN-pr40000/EN-40000-1-4-generic-security-requirements/" />
+
+  <!-- Mobile Specific Metas
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Preload fonts
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <link rel="preload" href="/fonts/dm-serif-display-v4-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-v2-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- CSS
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  
+<link rel="stylesheet" href="/css/normalize.css">
+
+  
+<link rel="stylesheet" href="/css/skeleton.css">
+
+  
+<link rel="stylesheet" href="/css/custom.css">
+
+  
+<link rel="stylesheet" href="/css/prism-dark.css">
+
+  
+<link rel="stylesheet" href="/css/prism-line-numbers.css">
+
+  <!-- User css -->
+  
+  
+<link rel="stylesheet" href="/css/user.css">
+
+  
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="专注认证行业标准化研究，解读国内外认证政策与技术规范">
+  <meta name="keywords" content="CRA, 网络安全, EN-40000, 安全要求">
+  <meta name="author" content="标准研究组">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://bokidoki.github.io/standards/EN-pr40000/EN-40000-1-4-generic-security-requirements/index.html">
+  
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+    "@type": "Article",
+    "headline": "EN 40000-1-4 通用安全要求标准详解",
+    "description": "专注认证行业标准化研究，解读国内外认证政策与技术规范",
+    "author": {
+      "@type": "Person",
+      "name": "标准研究组"
+    },
+    "datePublished": "2026-03-23",
+    
+    "dateModified": "2026-03-23",
+    
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://bokidoki.github.io/standards/EN-pr40000/EN-40000-1-4-generic-security-requirements/index.html"
+    },
+    
+    "keywords": "CRA, 网络安全, EN-40000, 安全要求",
+    
+    
+    "publisher": {
+      "@type": "Organization",
+      "name": "认证标准解读",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://bokidoki.github.io/images/favicon.svg"
+      }
+    },
+    "url": "https://bokidoki.github.io/standards/EN-pr40000/EN-40000-1-4-generic-security-requirements/index.html"
+  }
+  </script>
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://bokidoki.github.io/standards/EN-pr40000/EN-40000-1-4-generic-security-requirements/index.html">
+  <meta property="og:title" content="EN 40000-1-4 通用安全要求标准详解">
+  <meta property="og:description" content="专注认证行业标准化研究，解读国内外认证政策与技术规范">
+  <meta property="og:site_name" content="认证标准解读">
+  <meta property="og:locale" content="zh_CN">
+  
+  <meta property="og:image" content="https://bokidoki.github.io/images/thumbnail.jpg">
+  
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EN 40000-1-4 通用安全要求标准详解">
+  <meta name="twitter:description" content="专注认证行业标准化研究，解读国内外认证政策与技术规范">
+  
+  <!-- Favicon
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+
+  <!-- Custom Theme Color Style
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <style>
+  a:not(.icon) {
+    text-decoration-color: #0FA0CE;
+    background-image: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0) 50%,
+      #0FA0CE 50%
+    );
+  }
+  blockquote {
+    border-left: 8px solid #0FA0CE;
+  }
+  .nanobar .bar {
+    background: #0FA0CE;
+  }
+  .button.button-primary:hover,
+  button.button-primary:hover,
+  input[type="submit"].button-primary:hover,
+  input[type="reset"].button-primary:hover,
+  input[type="button"].button-primary:hover,
+  .button.button-primary:focus,
+  button.button-primary:focus,
+  input[type="submit"].button-primary:focus,
+  input[type="reset"].button-primary:focus,
+  input[type="button"].button-primary:focus {
+    background-color: #0FA0CE;
+    border-color: #0FA0CE;
+  }
+  input[type="email"]:focus,
+  input[type="number"]:focus,
+  input[type="search"]:focus,
+  input[type="text"]:focus,
+  input[type="tel"]:focus,
+  input[type="url"]:focus,
+  input[type="password"]:focus,
+  textarea:focus,
+  select:focus {
+    border: 1px solid #0FA0CE;
+  }
+</style>
+
+  <!-- Google Analytics (With Privacy Settings On)
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  
+
+  
+  <script src="/js/pic.min.js" defer></script>
+  
+
+  
+
+<meta name="generator" content="Hexo 8.1.1"><link rel="alternate" href="/atom.xml" title="认证标准解读" type="application/atom+xml">
+</head>
+
+<body>
+  <div class="container">
+    <div class="row">
+      <div>
+
+        <div class="row">
+  <div class="two columns" style="max-width: 50px">
+    <h1 class="mt-2 mode">
+      <a href="/" style="text-decoration: none;">
+        <img src="/images/favicon.svg" alt="Logo" style="width: 32px; height: 32px;">
+      </a>
+    </h1>
+  </div>
+
+  <div class="six columns ml-1">
+    <h1 class="mt-2">
+      认证标准解读
+    </h1>
+  </div>
+
+  <div class="twelve columns">
+    <div class="row">
+      <div class="nine columns left">
+        <a href="/">Home</a>
+        
+          
+          <a href="/" class="ml">首页</a>
+          
+        
+          
+          <a href="/archives" class="ml">归档</a>
+          
+        
+          
+          <a href="/tags" class="ml">标签</a>
+          
+        
+        
+          
+            <a href="mailto:280327097@qq.com" target="_blank" class="ml">Email</a>
+          
+        
+      </div>
+    </div>
+    <hr style="margin-bottom: 2.6rem">
+  </div>
+</div>
+
+        <div class="trans">
+            <h2>EN 40000-1-4 通用安全要求标准详解</h2>
+
+  <h2 id="概述"><a href="#概述" class="headerlink" title="概述"></a>概述</h2><p><strong>prEN 40000-1-4</strong> 全称 “Cybersecurity requirements for products with digital elements - Part 1-4: Generic Security Requirements”，是 EN 40000 系列中最重要的产品导向标准，直接映射 CRA Annex I Part 1 的安全要求。</p>
+<h2 id="基本信息"><a href="#基本信息" class="headerlink" title="基本信息"></a>基本信息</h2><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>标准编号</strong></td>
+<td>prEN 40000-1-4</td>
+</tr>
+<tr>
+<td><strong>项目编号</strong></td>
+<td>Project 2</td>
+</tr>
+<tr>
+<td><strong>性质</strong></td>
+<td>产品导向标准</td>
+</tr>
+<tr>
+<td><strong>预期发布</strong></td>
+<td>2027.10.30</td>
+</tr>
+</tbody></table>
+<h2 id="标准结构"><a href="#标准结构" class="headerlink" title="标准结构"></a>标准结构</h2><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line">EN 40000-1-4</span><br><span class="line">     │</span><br><span class="line">     ├── Essential Requirements (ESR)</span><br><span class="line">     │       │</span><br><span class="line">     │       └── 直接映射 CRA Annex I Part 1 (a-m)</span><br><span class="line">     │</span><br><span class="line">     ├── Security Objectives (SO)</span><br><span class="line">     │       │</span><br><span class="line">     │       └── 高层目标（如 SO.AccessControl）</span><br><span class="line">     │</span><br><span class="line">     └── Control Requirements (CR)</span><br><span class="line">             │</span><br><span class="line">             └── 技术评估标准</span><br></pre></td></tr></table></figure>
+
+<h2 id="ESR-映射表"><a href="#ESR-映射表" class="headerlink" title="ESR 映射表"></a>ESR 映射表</h2><h3 id="CRA-Annex-I-Part-1-要求映射"><a href="#CRA-Annex-I-Part-1-要求映射" class="headerlink" title="CRA Annex I Part 1 要求映射"></a>CRA Annex I Part 1 要求映射</h3><table>
+<thead>
+<tr>
+<th>ESR</th>
+<th>CRA 要求</th>
+<th>安全目标</th>
+<th>控制要求系列</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>(a)</td>
+<td>漏洞评估</td>
+<td>GEC-1</td>
+<td>最新软件&#x2F;硬件</td>
+</tr>
+<tr>
+<td>(b)</td>
+<td>安全默认配置</td>
+<td>GEC-2, GEC-4, GEC-9</td>
+<td>限制服务暴露、文档接口、安全启动</td>
+</tr>
+<tr>
+<td>(c)</td>
+<td>安全更新</td>
+<td>SUM 系列</td>
+<td>可更新性、用户通知、推迟选项</td>
+</tr>
+<tr>
+<td>(d)</td>
+<td>授权访问</td>
+<td>AUM, ACM 系列</td>
+<td>认证机制、访问控制</td>
+</tr>
+<tr>
+<td>(e)</td>
+<td>机密性保护</td>
+<td>SSM, CCK</td>
+<td>安全存储、密钥保护</td>
+</tr>
+<tr>
+<td>(f)</td>
+<td>完整性保护</td>
+<td>SCM, CCK</td>
+<td>安全通信、密钥保护</td>
+</tr>
+<tr>
+<td>(l)</td>
+<td>监控和日志</td>
+<td>LGM, MON 系列</td>
+<td>记录安全相关活动</td>
+</tr>
+<tr>
+<td>(m)</td>
+<td>数据删除</td>
+<td>DLM 系列</td>
+<td>安全数据删除</td>
+</tr>
+</tbody></table>
+<h3 id="控制要求系列说明"><a href="#控制要求系列说明" class="headerlink" title="控制要求系列说明"></a>控制要求系列说明</h3><table>
+<thead>
+<tr>
+<th>系列</th>
+<th>名称</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>GEC</strong></td>
+<td>Generic Controls</td>
+<td>通用控制要求</td>
+</tr>
+<tr>
+<td><strong>SUM</strong></td>
+<td>Secure Update Management</td>
+<td>安全更新管理</td>
+</tr>
+<tr>
+<td><strong>AUM</strong></td>
+<td>Authentication Management</td>
+<td>认证管理</td>
+</tr>
+<tr>
+<td><strong>ACM</strong></td>
+<td>Access Control Management</td>
+<td>访问控制管理</td>
+</tr>
+<tr>
+<td><strong>SSM</strong></td>
+<td>Secure Storage Management</td>
+<td>安全存储管理</td>
+</tr>
+<tr>
+<td><strong>SCM</strong></td>
+<td>Secure Communication Management</td>
+<td>安全通信管理</td>
+</tr>
+<tr>
+<td><strong>CCK</strong></td>
+<td>Cryptographic Key Management</td>
+<td>密钥管理</td>
+</tr>
+<tr>
+<td><strong>LGM</strong></td>
+<td>Log Management</td>
+<td>日志管理</td>
+</tr>
+<tr>
+<td><strong>MON</strong></td>
+<td>Monitoring</td>
+<td>监控</td>
+</tr>
+<tr>
+<td><strong>DLM</strong></td>
+<td>Data Lifecycle Management</td>
+<td>数据生命周期管理</td>
+</tr>
+</tbody></table>
+<h2 id="参考标准"><a href="#参考标准" class="headerlink" title="参考标准"></a>参考标准</h2><p>EN 40000-1-4 整合了以下现有标准：</p>
+<table>
+<thead>
+<tr>
+<th>标准</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>EN 18031:2024</strong></td>
+<td>无线设备网络安全协调标准</td>
+</tr>
+<tr>
+<td><strong>IEC 62443-4-2</strong></td>
+<td>工业自动化安全要求</td>
+</tr>
+<tr>
+<td><strong>ETSI EN 303 645</strong></td>
+<td>物联网安全基线</td>
+</tr>
+<tr>
+<td><strong>ISO&#x2F;IEC 27002</strong></td>
+<td>信息安全控制措施</td>
+</tr>
+</tbody></table>
+<h2 id="产品类别适用"><a href="#产品类别适用" class="headerlink" title="产品类别适用"></a>产品类别适用</h2><p>标准将产品分为不同风险等级：</p>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>CRA 分类</th>
+<th>适用要求</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Horizontal</strong></td>
+<td>所有产品</td>
+<td>基础要求</td>
+</tr>
+<tr>
+<td><strong>Important Class I</strong></td>
+<td>中等风险</td>
+<td>增强要求</td>
+</tr>
+<tr>
+<td><strong>Important Class II</strong></td>
+<td>高风险</td>
+<td>完整要求 + 符合性评估</td>
+</tr>
+<tr>
+<td><strong>Critical</strong></td>
+<td>最高风险</td>
+<td>最严格要求 + 第三方评估</td>
+</tr>
+</tbody></table>
+<h2 id="与其他标准的关系"><a href="#与其他标准的关系" class="headerlink" title="与其他标准的关系"></a>与其他标准的关系</h2><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line">                 CRA Annex I Part 1</span><br><span class="line">                        │</span><br><span class="line">                        ▼</span><br><span class="line">      ┌─────────────────────────────────┐</span><br><span class="line">      │      EN 40000-1-4               │</span><br><span class="line">      │  Generic Security Requirements  │</span><br><span class="line">      └─────────────────────────────────┘</span><br><span class="line">                        │</span><br><span class="line">      ┌─────────────────┼─────────────────┐</span><br><span class="line">      │                 │                 │</span><br><span class="line">      ▼                 ▼                 ▼</span><br><span class="line">┌──────────┐     ┌──────────┐     ┌──────────┐</span><br><span class="line">│EN 18031  │     │IEC 62443 │     │ETSI EN   │</span><br><span class="line">│无线设备   │     │工业自动化 │     │303 645   │</span><br><span class="line">└──────────┘     └──────────┘     └──────────┘</span><br></pre></td></tr></table></figure>
+
+<h2 id="实施时间线"><a href="#实施时间线" class="headerlink" title="实施时间线"></a>实施时间线</h2><table>
+<thead>
+<tr>
+<th>时间节点</th>
+<th>里程碑</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2026.10</td>
+<td>垂直标准交付</td>
+</tr>
+<tr>
+<td>2027.10.30</td>
+<td>EN 40000-1-4 预期发布</td>
+</tr>
+<tr>
+<td>2027.12.11</td>
+<td>CRA 全面适用</td>
+</tr>
+</tbody></table>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><table>
+<thead>
+<tr>
+<th>来源</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>complycra.eu</td>
+<td><a target="_blank" rel="noopener" href="https://complycra.eu/cra-standards/">CRA Standards</a></td>
+</tr>
+<tr>
+<td>Applus Laboratories</td>
+<td><a target="_blank" rel="noopener" href="https://www.appluslaboratories.com/global/en/resource-center/eu-cyber-resilience-act/cra-requirements-standards-mapping">CRA Requirements Standards Mapping</a></td>
+</tr>
+</tbody></table>
+
+  <p><a class="classtest-link" href="/tags/CRA/" rel="tag">CRA</a>, <a class="classtest-link" href="/tags/EN-40000/" rel="tag">EN-40000</a>, <a class="classtest-link" href="/tags/%E5%AE%89%E5%85%A8%E8%A6%81%E6%B1%82/" rel="tag">安全要求</a>, <a class="classtest-link" href="/tags/%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/" rel="tag">网络安全</a> — 2026年3月23日</p>
+  
+  
+  <p id="busuanzi_page" style="color: #888; font-size: 0.9rem;">
+    <span id="busuanzi_container_page_pv">
+      本文阅读量 <span id="busuanzi_value_page_pv"></span> 次
+    </span>
+  </p>
+  
+  
+  
+
+
+  <hr>
+  <section id="comments" class="mt-2 mb-3">
+    <h3>评论</h3>
+    <script src="https://giscus.app/client.js"
+      data-repo="bokidoki/bokidoki.github.io"
+      data-repo-id="MDEwOlJlcG9zaXRvcnkzODA4NzAyODg="
+      data-category="Announcements"
+      data-category-id="DIC_kwDOFrOekM4C4W5W"
+      data-mapping="pathname"
+      data-strict="0"
+      data-reactions-enabled="1"
+      data-emit-metadata="0"
+      data-input-position="top"
+      data-theme="light"
+      data-lang="zh-CN"
+      data-loading="lazy"
+      crossorigin="anonymous"
+      async>
+    </script>
+  </section>
+
+
+
+        </div>
+        <div class="row mt-2">
+  <h3>Search</h3>
+  <div><input id="search-text" title="search" class="search-text" type="text" placeholder="search......"></div>
+  <div style="margin-top: 1.5rem;">
+    <ul id="result"></ul>
+  </div>
+</div>
+        <div class="row mt-2">
+  
+    <div class="eight columns">
+      <p id="madewith">Made with ❤ and
+        <a class="footer-link icon" href="https://hexo.io" target="_blank" style="text-decoration: none;" rel="noreferrer" aria-label="Hexo.io">
+        <svg class="hexo svg-hov" width="14" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>Hexo.js</title><path d="M12 .007L1.57 6.056V18.05L12 23.995l10.43-6.049V5.952L12 .007zm4.798 17.105l-.939.521-.939-.521V12.94H9.08v4.172l-.94.521-.938-.521V6.89l.939-.521.939.521v4.172h5.84V6.89l.94-.521.938.521v10.222z"/></svg>
+        </a>
+        
+        at <a href="https://bokidoki.github.io" target="_blank" rel="noreferrer">Lynd</a> · 280327097@qq.com.</p>
+        
+      <!-- Busuanzi Visitor Count -->
+      
+      <p id="busuanzi">
+        <span id="busuanzi_container_site_pv">
+          本站总访问量 <span id="busuanzi_value_site_pv"></span> 次
+        </span>
+        <span style="margin: 0 0.5rem;">|</span>
+        <span id="busuanzi_container_site_uv">
+          访客数 <span id="busuanzi_value_site_uv"></span> 人次
+        </span>
+      </p>
+      
+    </div>
+
+    <!-- Sepcial thanks to https://simpleicons.org/ for the icons -->
+    <div class="four columns mb-3 posisi" >
+      
+
+      
+
+      
+
+      
+
+      
+
+    </div>
+  
+</div>
+
+<!-- Busuanzi JS -->
+
+<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+
+      </div>
+
+    </div>
+
+  </div>
+  <script src="/js/nanobar.min.js"></script>
+
+  <script>
+    var options = {
+      classname: 'nanobar',
+      id: 'myNanobar'
+    };
+    var nanobar = new Nanobar(options);
+    nanobar.go(30);
+    nanobar.go(76);
+    nanobar.go(100);
+  </script>
+
+</body>
+
+</html>
