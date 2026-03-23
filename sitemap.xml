@@ -118,60 +118,6 @@
     <priority>0.6</priority>
   </url>
   
-  <url>
-    <loc>https://bokidoki.github.io/standards/EN-pr40000/prEN-40000-5/</loc>
-    
-    <lastmod>2026-03-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/standards/EN-pr40000/prEN-40000-1-1/</loc>
-    
-    <lastmod>2026-03-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/standards/EN-pr40000/prEN-40000-1-2/</loc>
-    
-    <lastmod>2026-03-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/standards/EN-pr40000/prEN-40000-2/</loc>
-    
-    <lastmod>2026-03-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/standards/EN-pr40000/prEN-40000-3/</loc>
-    
-    <lastmod>2026-03-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/standards/EN-pr40000/prEN-40000-4/</loc>
-    
-    <lastmod>2026-03-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
 
   <url>
     <loc>https://bokidoki.github.io/</loc>
@@ -218,6 +164,34 @@
   
   <url>
     <loc>https://bokidoki.github.io/tags/%E5%8D%95%E4%B8%80%E6%8A%A5%E5%91%8A%E5%B9%B3%E5%8F%B0/</loc>
+    <lastmod>2026-03-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://bokidoki.github.io/tags/2025-2392/</loc>
+    <lastmod>2026-03-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://bokidoki.github.io/tags/%E9%87%8D%E8%A6%81%E4%BA%A7%E5%93%81/</loc>
+    <lastmod>2026-03-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://bokidoki.github.io/tags/%E5%85%B3%E9%94%AE%E4%BA%A7%E5%93%81/</loc>
+    <lastmod>2026-03-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://bokidoki.github.io/tags/%E6%8A%80%E6%9C%AF%E6%8F%8F%E8%BF%B0/</loc>
     <lastmod>2026-03-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -308,34 +282,6 @@
   </url>
   
   <url>
-    <loc>https://bokidoki.github.io/tags/2025-2392/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/tags/%E9%87%8D%E8%A6%81%E4%BA%A7%E5%93%81/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/tags/%E5%85%B3%E9%94%AE%E4%BA%A7%E5%93%81/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/tags/%E6%8A%80%E6%9C%AF%E6%8F%8F%E8%BF%B0/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://bokidoki.github.io/tags/PCI-MPoC/</loc>
     <lastmod>2026-03-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -357,77 +303,7 @@
   </url>
   
   <url>
-    <loc>https://bokidoki.github.io/tags/EN-pr40000/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/tags/%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/tags/%E6%AC%A7%E7%9B%9F%E6%A0%87%E5%87%86/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/tags/%E6%9C%AF%E8%AF%AD%E5%AE%9A%E4%B9%89/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://bokidoki.github.io/tags/%E5%AE%89%E5%85%A8%E6%A0%87%E5%87%86/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/tags/%E7%BD%91%E7%BB%9C%E5%BC%B9%E6%80%A7/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/tags/%E5%AE%89%E5%85%A8%E5%8E%9F%E5%88%99/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/tags/%E6%BC%8F%E6%B4%9E%E7%AE%A1%E7%90%86/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/tags/%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/tags/ETSI/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/tags/IoT%E5%AE%89%E5%85%A8/</loc>
     <lastmod>2026-03-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -503,6 +379,27 @@
     <priority>0.2</priority>
   </url>
   
+  <url>
+    <loc>https://bokidoki.github.io/tags/ETSI/</loc>
+    <lastmod>2026-03-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://bokidoki.github.io/tags/IoT%E5%AE%89%E5%85%A8/</loc>
+    <lastmod>2026-03-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://bokidoki.github.io/tags/%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/</loc>
+    <lastmod>2026-03-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
 
   
   <url>
@@ -520,7 +417,7 @@
   </url>
   
   <url>
-    <loc>https://bokidoki.github.io/categories/EN-pr40000/</loc>
+    <loc>https://bokidoki.github.io/categories/PSTI%E6%B3%95%E6%A1%88%E8%A7%A3%E8%AF%BB/</loc>
     <lastmod>2026-03-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -528,13 +425,6 @@
   
   <url>
     <loc>https://bokidoki.github.io/categories/ETSI%E6%A0%87%E5%87%86/</loc>
-    <lastmod>2026-03-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://bokidoki.github.io/categories/PSTI%E6%B3%95%E6%A1%88%E8%A7%A3%E8%AF%BB/</loc>
     <lastmod>2026-03-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
